@@ -1,8 +1,10 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?lines=Hi+there+is+EruditionHerta,+a+college+student+majoring+in+statistics.;I'm+learning+Deep+Generative+Models,+Neural+Temporal+Point+Processes,+Diffusion......;Welcome+constructive+rebuttals!&font=JetBrains+Mono&color=008000&duration=7000&width=1200&height=50)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?lines=Hi+there+is+EruditionHerta,+a+college+student+majoring+in+statistics.;I'm+learning+Deep+Generative+Models,+Multimodal+Models,+Agents......;Welcome+constructive+rebuttals!&font=JetBrains+Mono&color=008000&duration=7000&width=1200&height=50)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?lines=你好，我是EruditionHerta，一只统计学专业的大学牲。;我正在学习深度生成模型、神经时间点过程、扩散模型......;欢迎来和我友好对线！&font=JetBrains+Mono&color=008000&duration=7000&width=1200&height=50)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?lines=你好，我是EruditionHerta，一只统计学专业的大学牲。;我正在学习深度生成模型、多模态大模型、智能体......;欢迎来和我友好对线！&font=JetBrains+Mono&color=008000&duration=7000&width=1200&height=50)](https://git.io/typing-svg)
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=EruditionHerta&theme=xcode)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Ashutosh's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=EruditionHerta&theme=xcode)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+
 
 <body>
   <center>
